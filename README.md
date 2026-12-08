@@ -12,6 +12,34 @@
 </div>
 
 
+---
+
+<div align="center">
+
+## 👨‍💻 About Me
+
+*Curious about data. Passionate about technology. Driven by learning.*
+
+</div>
+
+🎓 **Education:** Pursuing B.E. in Computer Science (Artificial Intelligence & Machine Learning) at Theem College of Engineering (2023–2027).
+
+📊 **My Primary Focus:** Data Analytics and Business Intelligence — transforming raw data into meaningful insights.
+
+💻 **Technical Skills:** Working with SQL, Python, Excel and Power BI to strengthen my analytical and problem-solving abilities.
+
+🤖 **Beyond Analytics:** Exploring Data Science, Machine Learning and AI-based applications.
+
+🔍 **My Approach:** I believe in learning by doing. I prefer practical projects, real-world datasets and hands-on problem solving over just watching tutorials.
+
+🎯 **Career Goal:** Secure my first Data Analyst opportunity, gain industry experience and gradually expand into Data Science and AI/ML.
+
+♟️ **Outside Tech:** I enjoy playing chess and continuously challenging myself to learn something new.
+
+---
+
+
+
 <!--
 **saurabh823733/Saurabh823733** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
