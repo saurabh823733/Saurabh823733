@@ -1,4 +1,16 @@
-## Hi there 👋
+
+<div align="center">
+
+# 👋 Hi, I'm Saurabh Sharma
+
+### 📊 Aspiring Data Analyst | AI & ML Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights;SQL+%7C+Python+%7C+Excel+%7C+Power+BI;Exploring+Data+Science+%26+AI;Building+Projects%2C+Learning+Every+Day" alt="Typing SVG" />
+
+**Turning Data into Insights, and Ideas into Solutions.**
+
+</div>
+
 
 <!--
 **saurabh823733/Saurabh823733** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
