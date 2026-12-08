@@ -40,6 +40,21 @@
 
 
 
+
+### ☁️ Data Platforms & Cloud
+
+<p>
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+</p>
+
+### ✨ AI Tools & Assistants
+
+<p>
+<img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge"/>
+</p>
 <!--
 **saurabh823733/Saurabh823733** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
